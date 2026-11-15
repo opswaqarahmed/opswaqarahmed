@@ -2,85 +2,66 @@
 
 # Waqar Ahmed | AI Automation & Agentic AI
 
-**AI Automation & Agentic AI Specialist for renovation and home-service businesses**
+**AI Automation & Agentic AI Specialist for US & UK remodeling contractors and GoHighLevel agencies**
 
 *Make every lead move forward.*
 
-I build AI receptionists, GoHighLevel and n8n systems and websites for renovation and home-service businesses. Every enquiry answered and followed up.
+I build AI agents, GoHighLevel pipelines and n8n workflows for US and UK remodeling and home-improvement contractors, and the n8n + Supabase RAG backend for GoHighLevel agencies that serve them. Every enquiry is answered, qualified, followed up and accounted for.
 
-Before automation I spent about eight years in branch banking operations at MCB Bank, and I build AI the way a branch runs its day: every action has an owner and a record, and decisions stay with people. Everything is built inside accounts you own.
+Before automation I spent about eight years in branch banking operations at MCB Bank. I build AI agents the way a branch runs its day: every action has an owner, a status and a record, and prices, promises and decisions stay with people.
 
-> **Clear workflows. Useful automation. No black boxes.**
+## Flagship: 24/7 AI Website Receptionist
 
----
+A RAG chat widget that answers after-hours website enquiries from verified company facts, qualifies the lead, and syncs the contact, tags and opportunity stage into GoHighLevel through n8n.
 
-## Flagship service: 24/7 AI Website Receptionist
+## Architecture
 
-An AI agent on your website that answers visitor questions from your own approved content, day or night, and captures the enquiry for your team.
+| Layer | Stack | What it does |
+| --- | --- | --- |
+| Knowledge base | n8n + Gemini Embeddings + Supabase (`pgvector`) | One n8n run clears and reloads eight structured policy sections, with no duplicates. Row Level Security is on. |
+| AI agent | RAG chat widget + n8n | Answers from the knowledge base only. Hands over to a person for prices and anything outside the content. |
+| CRM | GoHighLevel | Contacts, tags, opportunity stages, pipelines and follow-up workflows. |
+| Lead operations | n8n + GoHighLevel | Lead scoring, routing, supplier quote requests, dated follow-up tasks and weekly reporting. |
 
----
+One after-hours enquiry, end to end:
 
-## What I work on
+`Website chat` → `AI agent answers from Supabase pgvector` → `Enquiry details captured` → `n8n creates the contact and opportunity in GoHighLevel` → `n8n scores the lead` → `Call task for the team`
 
-| Area | What it does |
-|---|---|
-| **AI website receptionist** | Answers visitor questions from the business's own approved content and captures the enquiry for the team |
-| **AI agents** | AI steps inside workflows where judgment helps: reading an enquiry, drafting a reply, summarising and tagging |
-| **Lead intake** | Capture inquiries, clean the data, route by service, prevent duplicates, notify the right owner |
-| **Follow-up** | Reply-aware follow-up that stops when the customer responds or the job is closed |
-| **Supplier quote requests** | Match active suppliers by trade and city, send individual requests, record status and next follow-up in the CRM |
-| **Reporting** | Scheduled data reads, owner and marketing dashboards, totals reconciled to source data |
-| **Websites** | Business websites built with AI-assisted tools |
+## Case studies (reference / sandbox builds)
 
-**Tools in my work:** GoHighLevel · n8n · AI agents & RAG · Google Sheets · Gmail · APIs & webhooks
+These are reference / sandbox builds for Elite Home Renovations, a practice company, using test or demo data. They show how I build with AI agents, GoHighLevel and n8n. They are not paid client work.
 
----
+| Build | Stack | What it does | Status |
+| --- | --- | --- | --- |
+| Website Estimate Assistant (offered as the 24/7 AI Website Receptionist) | RAG chat widget + n8n + GoHighLevel | Answers website visitor questions from the business's own verified facts, day or night. | Reference / sandbox build |
+| AI Knowledge Base & RAG Loader | n8n + Supabase `pgvector` + Gemini Embeddings | One-click workflow that clears and reloads eight structured policy sections. | Reference / sandbox build |
+| Site visit to supplier quote | GoHighLevel + n8n + Gmail | Matches suppliers by trade and city, sends each a quote request, logs a note and a dated follow-up task in GoHighLevel. | Tested in one sample run |
+| Quote intake and lead scoring | n8n + GoHighLevel | An 8-node n8n workflow scores new GoHighLevel contacts every 10 minutes and routes hot, warm and nurture leads. | Reference / sandbox build |
+| Lead-to-site-visit system | GoHighLevel | Free Estimate Request funnel, two pipelines, a 60-minute site-visit calendar and a four-email follow-up that stops when a visit is booked. | Reference / sandbox build |
+| Reporting and lead-source attribution | GoHighLevel | Five UTM contact fields, source-based workflow branching and owner notifications. | Reference / sandbox build, demo data |
+| AI customer experiences | GoHighLevel Conversation AI + Voice AI | A 24/7 chat and voice qualifier, plus a post-job review system. | Reference / sandbox build |
 
-## Featured work
+Evidence from the one supplier quote test run: 4 matching suppliers found, 4 emails accepted by Gmail, 0 send failures, CRM note and follow-up task recorded. Delivery to supplier inboxes was not confirmed.
 
-> **Portfolio note:** The projects below are **training portfolio implementations** built in a GHL practice sub-account (Elite Home Renovations) using test or demo data. They demonstrate implementation skills. They are not presented as paid client deployments or independently audited savings.
+## For GoHighLevel agencies
 
-**1. From site visit to supplier quote — GHL + n8n**
-When a job reaches the site-visit stage, n8n checks the project details, matches active suppliers by trade and city, sends individual quote requests, then records the result and a follow-up task in GHL.
-In the published LOOP test run, four matching suppliers were found, Gmail accepted four emails and there were zero send failures. *Accepted by Gmail does not mean delivered.*
-→ [Published case study](https://loop.org.pk/student-projects/supplier-quote-request-automation-ghl-n8n/)
+White-label n8n + Supabase RAG backend for US and UK GoHighLevel marketing agencies that serve home-service contractors. Your agency keeps the client relationship and the GoHighLevel account. I build the n8n workflows and Supabase (`pgvector`) knowledge bases behind your brand, to your naming, documentation and handover standards.
 
-**2. Dashboards and reporting from a clean test dataset**
-Seed demo opportunities safely, log each row's result, build role-specific dashboards, and reconcile totals to source data.
+## How I work
 
-**3. Lead intake and follow-up**
-Normalize incoming requests, route by service, prevent duplicate records, notify the right owner, and follow up with eligible leads.
-
----
-
-## How I build
-
-1. **Map** — current process, exceptions, data and success measure
-2. **Scope** — what is included, which paid accounts are needed, how acceptance works
-3. **Build & test** — test records first; duplicates, missing data and failed actions handled
-4. **Hand over** — ownership, monitoring, recovery and next improvements documented
-
----
-
-## Learning
-
-- Working in AI automation since **May 2022**
-- **LOOP Institute of Applied AI — GoHighLevel certification training:** completed
-
----
+- Scope, third-party costs and turnaround agreed in writing before any build
+- Built inside accounts you own, through a role-based team invite, never a password
+- Tested with test records first: duplicates, missing data, failed actions and questions the AI should not answer
+- Every workflow has an error branch, so a person is told when a step fails
+- Handed over with documentation and a Loom walkthrough
 
 ## Contact
 
-Khairpur District, Sindh, Pakistan. Working remotely with clients worldwide.
+- Website: https://opswaqarahmed.pages.dev/
+- Email: meetwith.waqarahmed@gmail.com
+- LinkedIn: https://www.linkedin.com/in/opswaqarahmed/
+- YouTube: https://www.youtube.com/@opswaqarahmed
+- X: https://x.com/opswaqarahmed
+- Linktree: https://linktr.ee/opswaqarahmed
 
-- Website: [opswaqarahmed.pages.dev](https://opswaqarahmed.pages.dev/)
-- LinkedIn: [linkedin.com/in/opswaqarahmed](https://www.linkedin.com/in/opswaqarahmed/)
-- Linktree: [linktr.ee/opswaqarahmed](https://linktr.ee/opswaqarahmed)
-- YouTube: [youtube.com/@opswaqarahmed](https://www.youtube.com/@opswaqarahmed)
-- X: [x.com/opswaqarahmed](https://x.com/opswaqarahmed)
-- Facebook · Instagram · Threads · TikTok: all at **@opswaqarahmed** (links on [Linktree](https://linktr.ee/opswaqarahmed))
-- Email: [opswaqarahmed@gmail.com](mailto:opswaqarahmed@gmail.com)
-
-If leads, quotes or reporting are falling between tools, message me with the process and the systems you use.
-
-<sub>Public repositories use synthetic or sanitized demo data. No client data, credentials or private workflow exports are published here.</sub>
+MBA and BBA (Honors). Working remotely from Khairpur District, Sindh, Pakistan, with clients worldwide.
