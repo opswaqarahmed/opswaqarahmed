@@ -1,15 +1,18 @@
 Waqar Ahmed | AI Automation & Agentic AI
 Make every lead move forward.
-I build AI agents, GoHighLevel pipelines and n8n workflows for home remodelers, residential contractors and home-service businesses worldwide, and white-label for GoHighLevel agencies.
-What I build
-24/7 AI Website Receptionist: an n8n AI agent that answers only from the business's own facts (Supabase pgvector + Gemini embeddings), qualifies the enquiry and books the visit in GoHighLevel.
-Lead operations: speed-to-lead from every source, follow-up that stops when people reply, supplier quote requests, owner reports.
-Foundations: clean GoHighLevel pipelines, central config and error alerts on every workflow.
-Demo builds
-Every repo here is a Demo: built on a sample company with test data, not client work.
-elite-demo: AI website receptionist for Elite Home Renovations (practice company, LOOP GoHighLevel training)
-From January 2027: a complete 13-part system for Apex Remodeling & Design (Demo), one repo per build
-Workflow exports have keys and IDs removed (YOUR_LOCATION_ID, YOUR_WEBHOOK_URL).
-How I work
-Built in accounts you own, through a team invite. Every workflow has an error alert. Prices and promises stay with your team.
-Book a 15-minute consultation: https://opswaqarahmed.pages.dev/contact/LinkedIn: https://www.linkedin.com/in/opswaqarahmed
+I build AI agents, GoHighLevel pipelines, and n8n workflows for home remodelers, residential contractors, and home-service businesses worldwide—as well as white-label solutions for GoHighLevel agencies.
+ What I Build
+24/7 AI Website Receptionist: An n8n AI agent that answers strictly from the business's own facts (Supabase pgvector + Gemini embeddings), qualifies the enquiry, and books the visit directly in GoHighLevel.
+Lead Operations: Instant speed-to-lead from every source, automated follow-ups that stop the moment people reply, supplier quote requests, and automated owner reports.
+Foundations: Clean GoHighLevel pipelines, centralized configuration, and built-in error alerts on every workflow.
+ Demo Builds
+Note: Every repository here is a Demo—built on a sample company with test data, not live client work. All workflow exports have sensitive keys and IDs sanitized (YOUR_LOCATION_ID, YOUR_WEBHOOK_URL).
+elite-demo: AI website receptionist built for Elite Home Renovations (practice company, LOOP GoHighLevel training).
+Coming January 2027: A complete 13-part automation system for Apex Remodeling & Design (Demo), structured as one repository per build.
+ How I Work
+100% Ownership: Everything is built inside accounts you own via a secure team invite.
+Built for Reliability: Every single workflow includes dedicated error alerting.
+Human-in-the-Loop: Pricing and final commitments always stay with your team.
+ Connect & Book
+ Book a 15-minute consultation: opswaqarahmed.pages.dev/contact
+ LinkedIn: linkedin.com/in/opswaqarahmed
