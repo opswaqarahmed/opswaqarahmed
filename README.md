@@ -1,41 +1,40 @@
-# Waqar Ahmed | AI Automation & Agentic AI
+# Waqar Ahmed
 
-**"Make every lead move forward."**
+**GoHighLevel & n8n Automation Specialist for home-service businesses**
 
-I build high-performance AI automation architectures and intelligent lead operations for home remodelers, residential contractors, and home-service businesses worldwide—as well as white-label backend systems for GoHighLevel agencies.
+I build lead-to-job systems and test how they fail, with the discipline of nearly 8 years in bank operations.
 
----
+**Open to full-time remote roles, in US hours.** Available immediately, and also open to contract work.
 
-### 🚀 Core Tech Stack & Architecture
+[Career page](https://opswaqarahmed.pages.dev/career/) · [LinkedIn](https://www.linkedin.com/in/opswaqarahmed) · [ops.waqarahmed@gmail.com](mailto:ops.waqarahmed@gmail.com)
 
-* **Agentic AI & RAG Systems:** 24/7 AI Website Receptionists powered by `Supabase (pgvector)` and `Gemini` / `Claude` / `OpenAI` embeddings—answering strictly from verified company data, qualifying enquiries, and booking appointments.
-* **Workflow Orchestration (`n8n`):** Custom webhook integrations, multi-channel speed-to-lead routing, automated supplier quote requests, owner reporting, and built-in error alerting on every workflow.
-* **CRM & Lead Operations (`GoHighLevel`):** Clean multi-stage pipelines, automated follow-ups that pause on reply, centralized configuration, and white-label snapshots.
+## Start here
 
----
+**[LeadFlow Home](https://github.com/opswaqarahmed/home-service-automation-demos)** covers the journey of a home-service customer, from first enquiry to referral, in GoHighLevel and n8n.
 
-### 💼 Featured Projects & Demo Builds
+[![Map of the LeadFlow Home system](https://raw.githubusercontent.com/opswaqarahmed/home-service-automation-demos/main/images/system-map.png)](https://github.com/opswaqarahmed/home-service-automation-demos)
 
-> **Note:** All public repositories are **Demo Builds** created with sample company data for demonstration and training purposes—not live client accounts. Sensitive credentials and IDs are sanitized.
+| Project | What it does | Test result | Still open |
+| --- | --- | --- | --- |
+| [Supplier bid management](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p08-supplier-bid-automation) (n8n, PostgreSQL, GoHighLevel) | Requests supplier prices, accepts one bid per link and ranks the bids in the CRM | 12 of 12 database tests, in three runs | Bid form runs on a local machine |
+| [AI website receptionist](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p12-rag-receptionist) (n8n, Supabase, Gemini) | Answers only from a knowledge base, in English, Urdu and Roman Urdu | 12 of 12 search tests, 19 of 19 chat checks | Not publicly hosted |
+| [Quote intake and follow-up](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p03-quote-intake-follow-up) (n8n, Google Sheets, Gmail) | Routes each request, spots repeat enquiries and follows up after 48 hours | All 23 tests run so far passed | 12 tests not run yet |
 
-* **24/7 AI Website Receptionist (RAG + Booking):** Knowledge-grounded chat agent built with `n8n`, `Supabase (pgvector)`, and `GoHighLevel` to answer service questions, qualify renovation enquiries, and book site visits automatically.
-* **End-to-End Contractor Lead Operations:** Multi-channel speed-to-lead routing, UTM attribution, automated lead scoring, reply-aware follow-up sequences, supplier quote requests, and weekly owner reporting.
+These are demo builds for a fictional remodeling company, using test data. The [status page](https://github.com/opswaqarahmed/home-service-automation-demos/blob/main/STATUS.md) lists what is proven and what is open in every project.
 
----
+## Experience
 
-### 🛠️ How I Work
+| When | What |
+| --- | --- |
+| June 2024 to now | Paid automation projects for multiple clients, independently and through BIZKO. Client work is private, so it is not on GitHub. |
+| July 2014 to May 2022 | MCB Bank, last role Branch Service Manager, supervising 9–11 staff. |
+| November 2026 | The AI Automation Engine – Professional GoHighLevel Certification, LOOP Institute of Applied AI. See my [published project](https://loop.org.pk/student-projects/supplier-quote-request-automation-ghl-n8n/). |
 
-* **100% Client Ownership:** Everything is built directly inside accounts you own via a secure team invite.
-* **Production Reliability:** Every workflow includes centralized variables and dedicated error alerting.
-* **Human-in-the-Loop:** Pricing, estimates, and final commitments always remain under your team's control.
+## Tools
 
----
-
-### 🌐 Connect With Me
-
-* **Portfolio & 15-Min Consultation:** [opswaqarahmed.pages.dev](https://opswaqarahmed.pages.dev/)
-* **LinkedIn:** [linkedin.com/in/opswaqarahmed](https://www.linkedin.com/in/opswaqarahmed)
-* **YouTube:** [@opswaqarahmed](https://www.youtube.com/@opswaqarahmed)
-* **X (Twitter):** [@opswaqarahmed](https://x.com/opswaqarahmed)
-* **All Links:** [linktr.ee/opswaqarahmed](https://linktr.ee/opswaqarahmed)
-* **Email:** [meetwith.waqarahmed@gmail.com](mailto:meetwith.waqarahmed@gmail.com)
+| Area | Tools |
+| --- | --- |
+| CRM and automation | GoHighLevel, n8n, APIs, webhooks |
+| AI | Chatbots, knowledge-base (RAG) assistants, Claude, Google Gemini |
+| Data | Supabase, PostgreSQL, Google Sheets |
+| Code | JavaScript and SQL, written with AI help and checked by testing |
